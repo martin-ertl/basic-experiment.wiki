@@ -59,3 +59,7 @@ The [GitHub manual][github-writing] mentions:
 [github-writing]: https://help.github.com/articles/basic-writing-and-formatting-syntax/#links "GitHub basic writing and formatting"
 
 Reference links as shown in the Daring Fireball section are working well in GitHub, too.
+
+## Pandoc
+
+The example link of format `[Daring Firewall](#daring-fireball)` (section tag only) to the above [Daring Firewall](#daring-fireball) section was found to work in the generated `html`, `docx` and `pdf` reports! It is a section link, as described by GitHub, specifying the section tag but no file name.
