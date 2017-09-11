@@ -20,7 +20,7 @@ Supports two styles for creating links:
 
     The title attribute is optional. Link names may contain letters, numbers and spaces, but are not case sensitive.
 
-Above examples are given with full URLs. Daring Fireball allows also _relative links_. These are **relative to the server**!
+Above examples are given with full URLs. Daring Fireball allows also _relative links_. These are **relative to the server!**
 
 Example relative links to [root][], [Home][] and [About][] pages (using implicit link names).
 
@@ -44,10 +44,12 @@ The [GitHub manual][github-writing] mentions:
 
 3. _Relative link_:
 
-    These are **relative to the current file**!
+    These are **relative to the current file!**
 
     An example relative link to the [About](About) page.
 
     An example relative link to the [About](About.md) Markdown source file.
 
 [github-writing]: https://help.github.com/articles/basic-writing-and-formatting-syntax/#links "GitHub basic writing and formatting"
+
+Reference links as shown in the Daring Fireball section are working well in GitHub, too.
