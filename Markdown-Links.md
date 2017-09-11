@@ -44,8 +44,10 @@ The [GitHub manual][github-writing] mentions:
 
 3. _Relative link_:
 
-    These are **relative to the repository**!
+    These are **relative to the current file**!
 
-    An example relative link to the [About](About.md) page.
+    An example relative link to the [About](About) page.
+
+    An example relative link to the [About](About.md) Markdown source file.
 
 [github-writing]: https://help.github.com/articles/basic-writing-and-formatting-syntax/#links "GitHub basic writing and formatting"
