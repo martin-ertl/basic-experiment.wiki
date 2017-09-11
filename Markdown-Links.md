@@ -62,4 +62,4 @@ Reference links as shown in the Daring Fireball section are working well in GitH
 
 ## Pandoc
 
-The example link of format `[Daring Firewall](#daring-fireball)` (section tag only) to the above [Daring Firewall](#daring-fireball) section was found to work in the generated `html`, `docx` and `pdf` reports! It is a section link, as described by GitHub, specifying the section tag but no file name.
+The example link of format `[Daring Firewall](#daring-fireball)` to the above [Daring Firewall](#daring-fireball) section was found to work in the generated `html`, `docx` and `pdf` reports! It is a **section link**, as described by GitHub, **specifying the section tag but no file name**.
