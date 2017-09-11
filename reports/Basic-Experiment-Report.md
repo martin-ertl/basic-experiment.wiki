@@ -41,7 +41,13 @@ The [GitHub manual](https://help.github.com/articles/basic-writing-and-formattin
 
 2.  *Section link*:
 
-    An example link to the above [Daring Firewall](/martin-ertl/basic-experiment/wiki/Markdown-Links#daring-fireball) section.
+    An example link to the above [Daring Firewall](https://github.com/martin-ertl/basic-experiment/wiki/Markdown-Links#daring-fireball) section (specifying the full GitHub URL).
+
+    An example link to the above [Daring Firewall](/martin-ertl/basic-experiment/wiki/Markdown-Links#daring-fireball) section (specifying the relative server path, as suggested by Daring Fireball).
+
+    An example link to the above [Daring Firewall](Markdown-Links#daring-fireball) section (using a GitHub relative link, as described below).
+
+    An example link to the above [Daring Firewall](#daring-fireball) section (using the section tag only).
 
 3.  *Relative link*:
 
