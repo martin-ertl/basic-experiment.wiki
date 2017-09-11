@@ -17,6 +17,8 @@ Supports two styles for creating links:
 
     This is an [example link](http://example.com/ "With a Title").
 
+    Here are example relative links: [root](/), [Home](/Home/) and [About](/About/)
+
 2.  Reference link:
 
     Reference-style links allow you to refer to your links by names, which you define elsewhere in your document:
@@ -24,5 +26,7 @@ Supports two styles for creating links:
     I get 10 times more traffic from [Google](http://google.com/ "Google") than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or [MSN](http://search.msn.com/ "MSN Search").
 
     I start my morning with a cup of coffee and [The New York Times](http://www.nytimes.com/).
+
+    Relative links to [root](/ "Wiki root"), [Home](/Home/ "Wiki home") and [About](/About/ "Wiki about") pages (using implicit link names).
 
     The title attribute is optional. Link names may contain letters, numbers and spaces, but are not case sensitive.
