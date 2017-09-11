@@ -1,5 +1,6 @@
 -   Markdown links
     -   Daring Fireball
+    -   GitHub
 
 Welcome to the basic-experiment wiki!
 
@@ -11,15 +12,13 @@ Daring Fireball
 
 Supports two styles for creating links:
 
-1.  Inline link:
+1.  *Inline link*:
 
     This is an [example link](http://example.com/).
 
     This is an [example link](http://example.com/ "With a Title").
 
-    Here are example relative links: [root](/martin-ertl/basic-experiment/wiki/), [Home](/martin-ertl/basic-experiment/wiki/Home/) and [About](/martin-ertl/basic-experiment/wiki/About/)
-
-2.  Reference link:
+2.  *Reference link*:
 
     Reference-style links allow you to refer to your links by names, which you define elsewhere in your document:
 
@@ -27,6 +26,29 @@ Supports two styles for creating links:
 
     I start my morning with a cup of coffee and [The New York Times](http://www.nytimes.com/).
 
-    Relative links to [root](/martin-ertl/basic-experiment/wiki/ "Wiki root"), [Home](/martin-ertl/basic-experiment/wiki/Home/ "Wiki home") and [About](/martin-ertl/basic-experiment/wiki/About/ "Wiki about") pages (using implicit link names).
-
     The title attribute is optional. Link names may contain letters, numbers and spaces, but are not case sensitive.
+
+Above examples are given with full URLs. Daring Fireball allows also *relative links*. These are **relative to the server!**
+
+Example relative links to [root](/martin-ertl/basic-experiment/wiki/ "Wiki root"), [Home](/martin-ertl/basic-experiment/wiki/Home/ "Wiki home") and [About](/martin-ertl/basic-experiment/wiki/About/ "Wiki about") pages (using implicit link names).
+
+GitHub
+------
+
+The [GitHub manual](https://help.github.com/articles/basic-writing-and-formatting-syntax/#links "GitHub basic writing and formatting") mentions:
+
+1.  *Inline link* (same as above).
+
+2.  *Section link*:
+
+    An example link to the above [Daring Firewall](/martin-ertl/basic-experiment/wiki/Markdown-Links#daring-fireball) section.
+
+3.  *Relative link*:
+
+    These are **relative to the current file!**
+
+    An example relative link to the [About](About) page.
+
+    An example relative link to the [About](About.md) Markdown source file.
+
+Reference links as shown in the Daring Fireball section are working well in GitHub, too.

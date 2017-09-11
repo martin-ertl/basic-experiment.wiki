@@ -15,6 +15,7 @@
 <ul>
 <li><a href="#markdown-links">Markdown links</a><ul>
 <li><a href="#daring-fireball">Daring Fireball</a></li>
+<li><a href="#github">GitHub</a></li>
 </ul></li>
 </ul>
 </div>
@@ -23,16 +24,28 @@
 <h2 id="daring-fireball">Daring Fireball</h2>
 <p>Supports two styles for creating links:</p>
 <ol>
-<li><p>Inline link:</p>
+<li><p><em>Inline link</em>:</p>
 <p>This is an <a href="http://example.com/">example link</a>.</p>
-<p>This is an <a href="http://example.com/" title="With a Title">example link</a>.</p>
-<p>Here are example relative links: <a href="/martin-ertl/basic-experiment/wiki/">root</a>, <a href="/martin-ertl/basic-experiment/wiki/Home/">Home</a> and <a href="/martin-ertl/basic-experiment/wiki/About/">About</a></p></li>
-<li><p>Reference link:</p>
+<p>This is an <a href="http://example.com/" title="With a Title">example link</a>.</p></li>
+<li><p><em>Reference link</em>:</p>
 <p>Reference-style links allow you to refer to your links by names, which you define elsewhere in your document:</p>
 <p>I get 10 times more traffic from <a href="http://google.com/" title="Google">Google</a> than from <a href="http://search.yahoo.com/" title="Yahoo Search">Yahoo</a> or <a href="http://search.msn.com/" title="MSN Search">MSN</a>.</p>
 <p>I start my morning with a cup of coffee and <a href="http://www.nytimes.com/">The New York Times</a>.</p>
-<p>Relative links to <a href="/martin-ertl/basic-experiment/wiki/" title="Wiki root">root</a>, <a href="/martin-ertl/basic-experiment/wiki/Home/" title="Wiki home">Home</a> and <a href="/martin-ertl/basic-experiment/wiki/About/" title="Wiki about">About</a> pages (using implicit link names).</p>
 <p>The title attribute is optional. Link names may contain letters, numbers and spaces, but are not case sensitive.</p></li>
 </ol>
+<p>Above examples are given with full URLs. Daring Fireball allows also <em>relative links</em>. These are <strong>relative to the server!</strong></p>
+<p>Example relative links to <a href="/martin-ertl/basic-experiment/wiki/" title="Wiki root">root</a>, <a href="/martin-ertl/basic-experiment/wiki/Home/" title="Wiki home">Home</a> and <a href="/martin-ertl/basic-experiment/wiki/About/" title="Wiki about">About</a> pages (using implicit link names).</p>
+<h2 id="github">GitHub</h2>
+<p>The <a href="https://help.github.com/articles/basic-writing-and-formatting-syntax/#links" title="GitHub basic writing and formatting">GitHub manual</a> mentions:</p>
+<ol>
+<li><p><em>Inline link</em> (same as above).</p></li>
+<li><p><em>Section link</em>:</p>
+<p>An example link to the above <a href="/martin-ertl/basic-experiment/wiki/Markdown-Links#daring-fireball">Daring Firewall</a> section.</p></li>
+<li><p><em>Relative link</em>:</p>
+<p>These are <strong>relative to the current file!</strong></p>
+<p>An example relative link to the <a href="About">About</a> page.</p>
+<p>An example relative link to the <a href="About.md">About</a> Markdown source file.</p></li>
+</ol>
+<p>Reference links as shown in the Daring Fireball section are working well in GitHub, too.</p>
 </body>
 </html>

@@ -12,15 +12,13 @@ Welcome to the basic-experiment wiki!
 
 Supports two styles for creating links:
 
-1. Inline link:
+1. _Inline link_:
 
     This is an [example link](http://example.com/).
 
     This is an [example link](http://example.com/ "With a Title").
 
-    Here are example relative links: [root](/martin-ertl/basic-experiment/wiki/), [Home](/martin-ertl/basic-experiment/wiki/Home/) and [About](/martin-ertl/basic-experiment/wiki/About/)
-
-2. Reference link:
+2. _Reference link_:
 
     Reference-style links allow you to refer to your links by names, which you define elsewhere in your document:
 
@@ -28,9 +26,11 @@ Supports two styles for creating links:
 
     I start my morning with a cup of coffee and [The New York Times][NY Times].
 
-    Relative links to [root][], [Home][] and [About][] pages (using implicit link names).
-
     The title attribute is optional. Link names may contain letters, numbers and spaces, but are not case sensitive.
+
+Above examples are given with full URLs. Daring Fireball allows also _relative links_. These are **relative to the server!**
+
+Example relative links to [root][], [Home][] and [About][] pages (using implicit link names).
 
 [1]: http://google.com/        "Google"
 [2]: http://search.yahoo.com/  "Yahoo Search"
@@ -39,4 +39,26 @@ Supports two styles for creating links:
 [root]: /martin-ertl/basic-experiment/wiki/        "Wiki root"
 [home]: /martin-ertl/basic-experiment/wiki/Home/   "Wiki home"
 [about]: /martin-ertl/basic-experiment/wiki/About/ "Wiki about"
+
+## GitHub
+
+The [GitHub manual][github-writing] mentions:
+
+1. _Inline link_ (same as above).
+
+2. _Section link_:
+
+    An example link to the above [Daring Firewall](/martin-ertl/basic-experiment/wiki/Markdown-Links#daring-fireball) section.
+
+3. _Relative link_:
+
+    These are **relative to the current file!**
+
+    An example relative link to the [About](About) page.
+
+    An example relative link to the [About](About.md) Markdown source file.
+
+[github-writing]: https://help.github.com/articles/basic-writing-and-formatting-syntax/#links "GitHub basic writing and formatting"
+
+Reference links as shown in the Daring Fireball section are working well in GitHub, too.
 
