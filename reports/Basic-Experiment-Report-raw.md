@@ -123,3 +123,13 @@ Explicit link reference definitions always take priority over implicit header re
 
 [Pandoc User Guide]: http://pandoc.org/MANUAL.html "Pandoc User's Guide"
 
+## Conclusion
+
+We can have fully working cross-referencing, as follows:
+
+1. Start every page with a section header (of same or similar name).
+2. Use section links, but no page links.
+3. Use file-relative links:
+   1. Within a single page, use a link of format `[Daring Firewall](#daring-fireball)`: [Daring Firewall](#daring-fireball)
+   2. Across pages, use a link of format `[About](About#about)`: [About](About#about) - and strip away the file name prior to the document generation with Pandoc.
+

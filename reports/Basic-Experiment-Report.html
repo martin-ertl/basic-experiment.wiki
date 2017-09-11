@@ -19,6 +19,7 @@
 <li><a href="#pandoc">Pandoc</a><ul>
 <li><a href="#pandoc-user-guide">Pandoc User Guide</a></li>
 </ul></li>
+<li><a href="#conclusion">Conclusion</a></li>
 </ul></li>
 </ul>
 </div>
@@ -92,5 +93,14 @@
 <p>If there are multiple headers with identical text, the corresponding reference will link to the first one only, and you will need to use explicit links to link to the others, as described above.</p>
 <p>Like regular reference links, these references are case-insensitive.</p>
 <p>Explicit link reference definitions always take priority over implicit header references.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>We can have fully working cross-referencing, as follows:</p>
+<ol>
+<li>Start every page with a section header (of same or similar name).<br /></li>
+<li>Use section links, but no page links.<br /></li>
+<li>Use file-relative links:<br /></li>
+<li>Within a single page, use a link of format <code>[Daring Firewall](#daring-fireball)</code>: <a href="#daring-fireball">Daring Firewall</a><br /></li>
+<li>Across pages, use a link of format <code>[About](About#about)</code>: <a href="About#about">About</a> - and strip away the file name prior to the document generation with Pandoc.</li>
+</ol>
 </body>
 </html>
