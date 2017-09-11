@@ -17,7 +17,7 @@ Supports two styles for creating links:
 
     This is an [example link](http://example.com/ "With a Title").
 
-    Here are example relative links: [root](/), [Home](/Home/) and [About](/About/)
+    Here are example relative links: [root](/martin-ertl/basic-experiment/wiki/), [Home](/martin-ertl/basic-experiment/wiki/Home/) and [About](/martin-ertl/basic-experiment/wiki/About/)
 
 2.  Reference link:
 
@@ -27,6 +27,6 @@ Supports two styles for creating links:
 
     I start my morning with a cup of coffee and [The New York Times](http://www.nytimes.com/).
 
-    Relative links to [root](/ "Wiki root"), [Home](/Home/ "Wiki home") and [About](/About/ "Wiki about") pages (using implicit link names).
+    Relative links to [root](/martin-ertl/basic-experiment/wiki/ "Wiki root"), [Home](/martin-ertl/basic-experiment/wiki/Home/ "Wiki home") and [About](/martin-ertl/basic-experiment/wiki/About/ "Wiki about") pages (using implicit link names).
 
     The title attribute is optional. Link names may contain letters, numbers and spaces, but are not case sensitive.
