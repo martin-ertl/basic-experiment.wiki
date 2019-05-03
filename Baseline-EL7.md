@@ -92,6 +92,8 @@
 | `discount` | Installed | 2019-03-12 | User | [DCR-3158][] | |
 | `dos2unix` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `doxygen` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
+| `eccodes-devel` | TestInstall(dls010) | 2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | `flex_extract` build fails, not yet tested with `flexpart` |
+| `eccodes-doc` | TestInstall(dls010) |2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | `flex_extract` build fails, not yet tested with `flexpart` |
 | `emacs` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `environment-modules` | Installed | 2019-03-12 | AtmPipeline, User | [DCR-3158][] | |
 | `expat-devel` | Installed | 2019-03-12 | AtmTools | [DCR-3158][] | |
@@ -121,9 +123,9 @@
 | `glibc-headers` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `glibc-utils` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `graphviz` | Installed | 2019-03-12 | AtmPipeline, User | [DCR-3158][] | |
-| `grib_api` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
-| `grib_api-devel` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
-| `grib_api-static` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
+| `grib_api` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
+| `grib_api-devel` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
+| `grib_api-static` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
 | `gsl` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `gsl-devel` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `gtk-recordmydesktop` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
@@ -344,13 +346,3 @@
 | `xterm` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib-devel` | Installed | 2019-02-13 | EL6, AtmTools | [ATM-916][], [DCR-3158][] | |
-
-## Package List (incomming, [DCR-3179][])
-
-| Package Name | Status | Date | Modules | Change Requests | Comments |
-|:------------ |:------ |:----:|:------- |:--------------- |:-------- |
-| `grib_api` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
-| `grib_api-devel` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
-| `grib_api-static` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
-| `eccodes-devel` | TestInstall(dls010) | 2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | FlexExtract build failed |
-| `eccodes-doc` | TestInstall(dls010) |2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | FlexExtract build failed |
