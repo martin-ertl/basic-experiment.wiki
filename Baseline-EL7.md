@@ -2,20 +2,20 @@
 
 ## Change Requests
 
-1. [ATM-916][]: Contains the initial EL7 package list which was derived from the earlier EL6 package list, and provided by ULSU on 2019-02-13.
+1. [ATM-916][]: Initial EL7 package list which was derived from the earlier EL6 package list, and provided by ULSU on 2019-02-13.
 
 [ATM-916]: https://itscore.ctbto.org/browse/ATM-916
 
-## Components
+## Modules
 
-| Component Name | Description | References |
-|:-------------- |:----------- |:---------- |
+| Module Name | Description | References |
+|:----------- |:----------- |:---------- |
 | EL6 | Derived from earlier EL6 package list | [ATM-916][] |
 
 ## Package List
 
-| Package Name | Status | Date | Components | Change Requests |
-|:------------ |:------ |:----:|:---------- |:--------------- |
+| Package Name | Status | Date | Modules | Change Requests |
+|:------------ |:------ |:----:|:------- |:--------------- |
 | `ElectricFence` | Installed | 2019-02-13 | EL6 | [ATM-916][] |
 | `GMT` | Installed | 2019-02-13 | EL6 | [ATM-916][] |
 | `GMT-common` | Installed | 2019-02-13 | EL6 | [ATM-916][] |
