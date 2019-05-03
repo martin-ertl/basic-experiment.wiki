@@ -148,7 +148,7 @@
 | `perl-Email-Address` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-Exception-Base` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-Exception-Class` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
-| `perl-Exception-Class-TryCatch` | Installed | 2019-02-13 | EL6 | [ATM-916][] | [ATM-916][] | |
+| `perl-Exception-Class-TryCatch` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-GD` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-GDGraph` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-HTML-Format` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
@@ -268,7 +268,7 @@
 | `xmlto` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `xorg-x11-apps` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `xorg-x11-fonts-75dpi` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
-| `xorg-x11-fonts-ISO8859-2-75dpi` | Installed | 2019-02-13 | EL6 | [ATM-916][] | [ATM-916][] | |
+| `xorg-x11-fonts-ISO8859-2-75dpi` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `xorg-x11-server-Xvfb` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `xterm` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
