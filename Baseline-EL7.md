@@ -38,6 +38,7 @@
 | Deinstalled | Deinstalled from all RHEL 7 machines in all LANs; implies removal from EL7 baseline |
 | TestInstall(MACHINE) | Installed on MACHINE for testing |
 | TestDeinstall(MACHINE) | Deinstalled on MACHINE while still installed on all other machines, e.g. for testing installation of other packages |
+| Missing | To track requests when corresponding RHEL/EPEL 7 packages were not found |
 
 ## Package List
 
