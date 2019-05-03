@@ -8,7 +8,7 @@
 [ATM-612]: https://itscore.ctbto.org/browse/ATM-612
 [ATM-613]: https://itscore.ctbto.org/browse/ATM-613
 [ATM-916]: https://itscore.ctbto.org/browse/ATM-916
-[DCR-3158]: 8http://its.ctbto.org/browse/DCR-3158
+[DCR-3158]: http://its.ctbto.org/browse/DCR-3158
 
 ## Modules
 
