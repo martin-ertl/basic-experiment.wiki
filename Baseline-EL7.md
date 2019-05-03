@@ -30,6 +30,15 @@
 
 [ECaccess Web Toolkit]: https://confluence.ecmwf.int/display/ECAC/Web+Toolkit+-+The+full+featured+client
 
+## Package States
+
+| State Name | Description |
+|:---------- |:----------- |
+| Installed | Installed on all RHEL 7 machines in all LANs; implies inclusion in EL7 baseline |
+| Deinstalled | Deinstalled from all RHEL 7 machines in all LANs; implies removal from EL7 baseline |
+| TestInstall(MACHINE) | Installed on MACHINE for testing |
+| TestDeinstall(MACHINE) | Deinstalled on MACHINE while still installed on all other machines, e.g. for testing installation of other packages |
+
 ## Package List
 
 | Package Name | Status | Date | Modules | Change Requests | Comments |
