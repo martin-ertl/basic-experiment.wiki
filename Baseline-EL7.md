@@ -170,7 +170,7 @@
 | `patchutils` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl` | Installed | 2019-03-12 | AtmPipeline, EcaWebTk, User | [DCR-3158][], [DCR-3175][] | Provides `MIME::Base64` |
 | `perl-Carp` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
-| `perl-Class-Inspector` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Class-Inspector` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-Config-General` | Installed | 2019-02-13 | EL6, AtmPipeline | [ATM-916][], [DCR-3158][] | |
 | `perl-Crypt-SSLeay` | Installed | 2019-02-13 | EL6, EcaWebTk | [ATM-916][], [DCR-3175][] | |
 | `perl-DBD-Pg` | Installed | 2019-02-13 | EL6, AtmPipeline | [ATM-916][], [DCR-3158][] | |
@@ -188,10 +188,10 @@
 | `perl-File-Temp` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
 | `perl-GD` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-GDGraph` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
-| `perl-Getopt-Long` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Getopt-Long` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-HTML-Format` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-IO-Compress` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
-| `perl-IO-Socket-INET6` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-IO-Socket-INET6` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-IO-Socket-SSL` | Installed | 2019-02-13 | EL6, EcaWebTk | [ATM-916][], [DCR-3175][] | |
 | `perl-IO-Zlib` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-IPC-Run` | Installed | 2019-02-13 | EL6, AtmPipeline | [ATM-916][], [DCR-3158][] | |
@@ -200,17 +200,17 @@
 | `perl-Log-Dispatch` | Installed | 2019-02-13 | EL6, AtmPipeline | [ATM-916][], [DCR-3158][] | |
 | `perl-Mail-IMAPClient` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-Module-ScanDeps` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
-| `perl-Net-HTTP` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Net-HTTP` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-Net-SFTP-Foreign` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
-| `perl-Number-Bytes-Human` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Number-Bytes-Human` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-Object-InsideOut` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
 | `perl-PathTools` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
-| `perl-Pod-Usage` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
-| `perl-SOAP-Lite` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Pod-Usage` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-SOAP-Lite` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-Scalar-List-Utils` | Installed | 2019-03-12 | AtmPipeline | [DCR-3158][] | |
 | `perl-Spreadsheet-ParseExcel` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `perl-Template-Toolkit` | Installed | 2019-02-13 | EL6, AtmPipeline | [ATM-916][], [DCR-3158][] | |
-| `perl-Term-ProgressBar` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Term-ProgressBar` | TestInstall(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
 | `perl-TermReadKey` | Installed | 2019-02-13 | EL6, EcaWebTk | [ATM-916][], [DCR-3175][] | |
 | `perl-Tie-IxHash` | Installed | 2019-02-13 | EL6, AtmPipeline | [ATM-916][], [DCR-3158][] | |
 | `perl-Time-HiRes` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
