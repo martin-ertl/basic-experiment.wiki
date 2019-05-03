@@ -342,5 +342,5 @@
 | `grib_api` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
 | `grib_api-devel` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
 | `grib_api-static` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
-| `eccodes-devel` | TestInstall(dls010) | 2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | |
-| `eccodes-doc` | TestInstall(dls010) |2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | |
+| `eccodes-devel` | TestInstall(dls010) | 2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | FlexExtract build failed |
+| `eccodes-doc` | TestInstall(dls010) |2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | FlexExtract build failed |
