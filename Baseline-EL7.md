@@ -5,12 +5,14 @@
 1. [ATM-916][]: Initial EL7 package list which was derived from the earlier EL6 package list, and provided by ULSU on 2019-02-13. See also the discussions in [ATM-612][] and [ATM-613][].
 2. [DCR-3158][]: Additional baseline packages for ATM on RHEL7
 3. [DCR-3175][]: Additional baseline packages for ECaccess Web Toolkit on RHEL7
+4. [DCR-3179][]: Replacement of `grib_api` by `eccodes` packages on RHEL 7
 
 [ATM-612]: https://itscore.ctbto.org/browse/ATM-612
 [ATM-613]: https://itscore.ctbto.org/browse/ATM-613
 [ATM-916]: https://itscore.ctbto.org/browse/ATM-916
 [DCR-3158]: http://its.ctbto.org/browse/DCR-3158
 [DCR-3175]: http://its.ctbto.org/browse/DCR-3175
+[DCR-3179]: http://its.ctbto.org/browse/DCR-3179
 
 ## Modules
 
@@ -21,6 +23,7 @@
 | AtmScripts | ATM Scripts | |
 | AtmTools | ATM Tools | |
 | EcaWebTk | [ECaccess Web Toolkit][] | |
+| FlexExtract | `flex_extract` | |
 | Flexpart | FLEXPART | |
 | Qt40 | Qt 4.0 libraries, used by RN GUIs and ATM LI | |
 | User | User Tools | |
@@ -331,3 +334,13 @@
 | `xterm` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib-devel` | Installed | 2019-02-13 | EL6, AtmTools | [ATM-916][], [DCR-3158][] | |
+
+## Package List (incomming, [DCR-3179][])
+
+| Package Name | Status | Date | Modules | Change Requests | Comments |
+|:------------ |:------ |:----:|:------- |:--------------- |:-------- |
+| `grib_api` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
+| `grib_api-devel` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
+| `grib_api-static` | Installed, TestDeinstall(dls010) | 2019-02-13, 2019-04-08 | EL6 | [ATM-916][], [DCR-3179][] | Replaced by `eccodes` |
+| `eccodes-devel` | TestInstall(dls010) | 2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | |
+| `eccodes-doc` | TestInstall(dls010) |2019-04-08 | FlexExtract(TBD), Flexpart(TBD) | [DCR-3179][] | |
