@@ -4,11 +4,13 @@
 
 1. [ATM-916][]: Initial EL7 package list which was derived from the earlier EL6 package list, and provided by ULSU on 2019-02-13. See also the discussions in [ATM-612][] and [ATM-613][].
 2. [DCR-3158][]: Additional baseline packages for ATM on RHEL7
+3. [DCR-3175][]: Additional baseline packages for ECaccess Web Toolkit on RHEL7
 
 [ATM-612]: https://itscore.ctbto.org/browse/ATM-612
 [ATM-613]: https://itscore.ctbto.org/browse/ATM-613
 [ATM-916]: https://itscore.ctbto.org/browse/ATM-916
 [DCR-3158]: http://its.ctbto.org/browse/DCR-3158
+[DCR-3175]: http://its.ctbto.org/browse/DCR-3175
 
 ## Modules
 
@@ -18,9 +20,12 @@
 | AtmPipeline | ATM Pipeline | |
 | AtmScripts | ATM Scripts | |
 | AtmTools | ATM Tools | |
+| EcaWebTk | [ECaccess Web Toolkit][] | |
 | Flexpart | FLEXPART | |
 | Qt40 | Qt 4.0 libraries, used by RN GUIs and ATM LI | |
 | User | User Tools | |
+
+[ECaccess Web Toolkit]: https://confluence.ecmwf.int/display/ECAC/Web+Toolkit+-+The+full+featured+client
 
 ## Package List
 
@@ -317,3 +322,22 @@
 | `xterm` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib` | Installed | 2019-02-13 | EL6 | [ATM-916][] | |
 | `zlib-devel` | Installed | 2019-02-13 | EL6, AtmTools | [ATM-916][], [DCR-3158][] | |
+
+## Package List (incomming, [DCR-3175][])
+
+| Package Name | Status | Date | Modules | Change Requests | Comments |
+|:------------ |:------ |:----:|:------- |:--------------- |:-------- |
+| `perl` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | Provides `MIME::Base64` |
+| `perl-Getopt-Long` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Pod-Usage` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Net-HTTP` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-URI` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | Provides `URI::Escape` |
+| `perl-TermReadKey` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Term-ProgressBar` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Crypt-SSLeay` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-IO-Socket-SSL` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Class-Inspector` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-Number-Bytes-Human` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-IO-Socket-INET6` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| `perl-SOAP-Lite` | Testing(dls010) | 2019-04-08 | EcaWebTk | [DCR-3175][] | |
+| _UNKNOWN_ | Missing | 2019-04-08 | EcaWebTk | [DCR-3175][] | No package for Perl module `Term::Prompt` |
